@@ -1,4 +1,3 @@
 ## Hey there, :wave:
 
-I am a Robotics enthusiast \
-Currently immersed in the world of Robot Learning!
+I am a Robotics researcher with experience spanning robot hardware, model research, and post-training VLAs and WAMs
